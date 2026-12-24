@@ -11,4 +11,7 @@ def format_user(name, role="QA"):
 print(format_user("Anna"))
 print(format_user("Garegin", "Dev"))
 
+def clean_email(raw):
+    return raw.strip().lower()
 
+print(clean_email("  QA.Test@Example.COM "))
